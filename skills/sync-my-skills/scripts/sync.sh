@@ -44,4 +44,23 @@ for f in AGENTS.md APPEND_SYSTEM.md; do
   fi
 done
 
-echo "== done${DRY:+ (dry run, nothing copied)}"
+if [[ -n "$DRY" ]]; then
+  echo "== done (dry run, nothing copied)"
+  exit 0
+fi
+
+# Commit and push to GitHub when the backup folder is a git repo.
+if git -C "$BACKUP" rev-parse --is-inside-work-tree >/dev/null 2>&1; then
+  echo "== git"
+  git -C "$BACKUP" add -A
+  if git -C "$BACKUP" diff --cached --quiet; then
+    echo "no changes to commit"
+  else
+    git -C "$BACKUP" commit -q -m "Sync skills and Pi config ($(date '+%Y-%m-%d %H:%M'))"
+    git -C "$BACKUP" --no-pager log --oneline -1
+  fi
+  git -C "$BACKUP" push -q || die "git push failed. The local commit is safe. Fix the error, then run: git -C $BACKUP push"
+  echo "pushed to $(git -C "$BACKUP" remote get-url origin)"
+fi
+
+echo "== done"

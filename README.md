@@ -1,7 +1,8 @@
 # my_skills
 
 Backup of my agent skills and Pi config.
-The `sync-my-skills` skill keeps this folder up to date.
+The `sync-my-skills` skill keeps this folder up to date. It also commits
+and pushes to the private repo `MohanVashist1/my_skills` on GitHub.
 
 ## What is here
 
@@ -26,8 +27,13 @@ bash ~/.agents/skills/sync-my-skills/scripts/sync.sh
 
 ## Restore on a new computer
 
-1. Install Pi, Node.js, and git.
-2. Copy this folder to `~/Documents/personal/my_skills`.
+1. Install Pi, Node.js, git, and `gh`. Run `gh auth login`.
+2. Clone this repo:
+
+   ```sh
+   gh repo clone MohanVashist1/my_skills ~/Documents/personal/my_skills
+   ```
+
 3. Restore the skills:
 
    ```sh

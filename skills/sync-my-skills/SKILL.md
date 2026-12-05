@@ -7,6 +7,8 @@ description: Keep the my_skills backup folder in sync. Use after you create, edi
 
 The backup folder is `~/Documents/personal/my_skills`.
 It must always match the live skills and Pi config.
+It is a git repo. The script commits and pushes it to the private GitHub repo
+`MohanVashist1/my_skills`.
 
 ## When to run
 
@@ -28,17 +30,22 @@ Do not run it for changes to other projects.
    backup. If a deletion is not expected, stop and ask the user.
 3. Run the real sync:
    `bash ~/.agents/skills/sync-my-skills/scripts/sync.sh`
+   The real sync also commits and pushes all changes in the backup folder.
 4. If you edited a skill or config file that is described in
    `~/Documents/personal/my_skills/SKILLS_CHEATSHEET.md` or
    `~/Documents/personal/my_skills/AGENTS.md`, update those files too.
    Examples: a new skill, a removed skill, or a changed skill purpose.
-5. Tell the user in one line what was synced.
+   Then run step 3 again, so the changes are pushed.
+5. Tell the user in one line what was synced and pushed.
 
 ## Rules
 
 - Never copy `~/.pi/agent/auth.json`. It has secrets.
 - Never copy `~/.pi/agent/sessions/`, `npm/node_modules/`,
   `models-store.json`, or `claude-sdk/`. They are cache or private history.
+- Before the real sync, run `git -C ~/Documents/personal/my_skills status -s`.
+  If it shows changes that you did not make, ask the user before you sync.
+  The sync commits every change in the folder.
 - If the script prints `ERROR`, stop and show the error to the user.
   Do not work around it.
 - Edit skills in `~/.agents/skills/`, not in the backup folder.
