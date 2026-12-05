@@ -1,0 +1,103 @@
+{
+  "dismissed": {},
+  "skills": {
+    "code-review": {
+      "commit": "f72828b1963140a33111a18bb3c4c64ebac305bc",
+      "installedAt": "2026-12-05T20:26:09.081Z",
+      "pluginName": "mattpocock-skills",
+      "skillFolderHash": "6d6cf9478ad19b95ad74071570d8298edc748fcc",
+      "skillPath": "skills/engineering/code-review/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-05T20:26:09.081Z"
+    },
+    "domain-modeling": {
+      "commit": "f72828b1963140a33111a18bb3c4c64ebac305bc",
+      "installedAt": "2026-12-05T20:51:21.948Z",
+      "pluginName": "mattpocock-skills",
+      "skillFolderHash": "6e2e1a485c9806f700102f7da1a5b0fa8a851dda",
+      "skillPath": "skills/engineering/domain-modeling/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-05T20:51:21.948Z"
+    },
+    "grill-with-docs": {
+      "commit": "f72828b1963140a33111a18bb3c4c64ebac305bc",
+      "installedAt": "2026-12-05T20:51:16.250Z",
+      "pluginName": "mattpocock-skills",
+      "skillFolderHash": "eedaf2562c83155115e9c649fa3ecaac2e10e81d",
+      "skillPath": "skills/engineering/grill-with-docs/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-05T20:51:16.250Z"
+    },
+    "grilling": {
+      "commit": "f72828b1963140a33111a18bb3c4c64ebac305bc",
+      "installedAt": "2026-12-05T20:51:21.952Z",
+      "pluginName": "mattpocock-skills",
+      "skillFolderHash": "cc8ff87b358cf0330007c7538574bc274154869a",
+      "skillPath": "skills/productivity/grilling/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-05T20:51:21.952Z"
+    },
+    "python-testing-patterns": {
+      "commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
+      "installedAt": "2026-12-05T20:31:57.605Z",
+      "skillFolderHash": "9bfe15c2253de7c8b6f95ed20bf02d116d8ddcd6",
+      "skillPath": "plugins/python-development/skills/python-testing-patterns/SKILL.md",
+      "source": "wshobson/agents",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/wshobson/agents.git",
+      "updatedAt": "2026-12-05T20:31:57.605Z"
+    },
+    "setup-matt-pocock-skills": {
+      "commit": "f72828b1963140a33111a18bb3c4c64ebac305bc",
+      "installedAt": "2026-12-05T20:26:24.753Z",
+      "pluginName": "mattpocock-skills",
+      "skillFolderHash": "131dbe69c098a7de16ab3f765d293db1fcc1324a",
+      "skillPath": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-05T20:26:24.753Z"
+    },
+    "tdd": {
+      "commit": "f72828b1963140a33111a18bb3c4c64ebac305bc",
+      "installedAt": "2026-12-05T20:30:37.611Z",
+      "pluginName": "mattpocock-skills",
+      "skillFolderHash": "667dbdd00c09d0e2189e082986e6a4d61a67c2a6",
+      "skillPath": "skills/engineering/tdd/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-05T20:30:37.611Z"
+    },
+    "to-spec": {
+      "commit": "f72828b1963140a33111a18bb3c4c64ebac305bc",
+      "installedAt": "2026-12-05T20:26:09.087Z",
+      "pluginName": "mattpocock-skills",
+      "skillFolderHash": "136b9651747cfccbfbb7c50a6b0dfb757e7547d2",
+      "skillPath": "skills/engineering/to-spec/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-05T20:26:09.087Z"
+    },
+    "writing-plans": {
+      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "installedAt": "2026-12-05T20:26:11.561Z",
+      "skillFolderHash": "cc97fa00eb2ccd4f283e34eb2ba06a48e1e679f7",
+      "skillPath": "skills/writing-plans/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/obra/superpowers.git",
+      "updatedAt": "2026-12-05T20:26:11.561Z"
+    }
+  },
+  "version": 3
+}

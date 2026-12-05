@@ -1,0 +1,12 @@
+{
+  "lastChangelogVersion": "1.8.0",
+  "deviceId": "6d40f4e0-2d04-474f-bbc4-72818a612fab",
+  "defaultProvider": "openai",
+  "defaultModel": "gpt-6.2-sol",
+  "packages": [
+    "npm:pi-claude-subscription"
+  ],
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-claude-subscription\",\"scope\":\"user\"}": "0.2.4"
+  }
+}

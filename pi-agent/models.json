@@ -1,0 +1,46 @@
+{
+  "$schema": "https://pi.dev/schemas/models.schema.json",
+  "providers": {
+    "omlx": {
+      "name": "oMLX (local)",
+      "baseUrl": "http://127.0.0.1:8000/v1",
+      "api": "openai-completions",
+      "apiKey": "!plutil -extract auth.api_key raw -o - /Users/mohanv/.omlx/settings.json",
+      "models": [
+        {
+          "id": "Qwen3.8-27B-oQ4e-mtp",
+          "name": "Qwen 3.8 27B (local)",
+          "reasoning": true,
+          "input": ["text"],
+          "contextWindow": 32768,
+          "maxTokens": 16384,
+          "thinkingLevelMap": { "minimal": null, "high": null, "xhigh": "xhigh" },
+          "samplingParamsByThinkingLevel": {
+            "off": { "temperature": 0.7, "top_p": 0.8 }
+          },
+          "compat": {
+            "thinkingFormat": "chat-template",
+            "chatTemplateKwargs": {
+              "enable_thinking": { "$var": "thinking.enabled" },
+              "preserve_thinking": true,
+              "reasoning_effort": { "$var": "thinking.effort", "omitWhenOff": true }
+            }
+          }
+        },
+        {
+          "id": "Qwen3.6-35B-A3B-oQ6e-mtp",
+          "name": "Qwen 3.6 35B-A3B (local)",
+          "reasoning": true,
+          "input": ["text"],
+          "contextWindow": 32768,
+          "maxTokens": 16384,
+          "thinkingLevelMap": { "minimal": null, "low": null, "medium": null },
+          "samplingParamsByThinkingLevel": {
+            "off": { "temperature": 0.7, "top_p": 0.8 }
+          },
+          "compat": { "thinkingFormat": "qwen-chat-template" }
+        }
+      ]
+    }
+  }
+}
